@@ -1,21 +1,19 @@
-  # Hi, I'm envoku (￣▽￣)ノ
+# Hi, I'm envoku (￣▽￣)ノ
 
-Student, open-source enthusiast, and a Rust fan.
+Student, open-source enthusiast, Rust fan (｡•̀ᴗ-)✧
 
-I mostly write Rust for fun and learning. I like reading source code, fixing small things, and trying to understand how tools work under the hood. I also enjoy vibe coding with AI tools — letting AI help me prototype and explore ideas quickly, then digging into the code myself.
+I write Rust for fun and to learn. I like reading source code, fixing small things, and figuring out how a tool works underneath. I also vibe code with AI: it helps me sketch an idea fast, then I go read the code myself (´･ω･`)
 
-I'm a bit of a tech omnivore: I jump between languages, tools, and project ideas depending on what seems fun or useful. Still figuring out what to build next, but I'm enjoying the process.
+I hop between languages, tools, and project ideas, whichever looks fun or useful. Still figuring out what to build next, and I'm enjoying that (・ω・)
 
-A few things about me:
+- Learning more Rust (ง •̀_•́)ง
+- CLI tools, systems programming, developer tooling, AI-assisted coding
+- Browse open-source projects, and chip in once in a while (•̀ᴗ•́)و
+- Git, GitHub, Linux, and Markdown, most days
 
-- Student, currently learning more Rust
-- Interested in CLI tools, systems programming, developer tooling, and AI-assisted coding
-- Like browsing open-source projects and occasionally contributing
-- Use Git, GitHub, Linux, and Markdown daily
-
-You can find me here:
+Find me (´｡• ᵕ •｡`)
 
 - GitHub: [@envoku](https://github.com/envoku)
-- Email: [envo@lemonhub.net](mailto:envo@lemonhub.net)
+- Email: [envoku@icloud.com](mailto:envoku@icloud.com)
 
-If you're working on something interesting in Rust, open source, or vibe coding, feel free to reach out. I'm always up for a chat ( •̀ ω •́ )
+Working on Rust, open source, or vibe coding? Ping me. I'm up for a chat ( •̀ ω •́ )✧
