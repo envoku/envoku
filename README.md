@@ -11,6 +11,10 @@ I hop between languages, tools, and project ideas, whichever looks fun or useful
 - Browse open-source projects, and chip in once in a while (•̀ᴗ•́)و
 - Git, GitHub, Linux, and Markdown, most days
 
+What I'm working on ( •̀ ω •́ )✧
+
+- **[qel](https://github.com/envoku/qel)** — a complete Git implementation in Rust. Every Git behavior (object store, index, packfiles/deltas, wire protocol v0 & v2, and native SSH/HTTPS transports) is written in-tree, interoperating with real `git` in both directions.
+
 Find me (´｡• ᵕ •｡`)
 
 - GitHub: [@envoku](https://github.com/envoku)
