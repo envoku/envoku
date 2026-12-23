@@ -27,6 +27,11 @@ curl -fsSL https://raw.githubusercontent.com/envoku/qel/main/install.sh | sh
 - Own HTML, CSS, layout, rendering, networking, and JS engines
 - Not Chromium, not Gecko (｡•̀ᴗ-)✧
 
+**[skrel](https://github.com/envoku/skrel)** — a block editor based on Scratch.
+
+- Own branding; `.sb3` compatible
+- Not affiliated with the Scratch Foundation
+
 ### Elsewhere
 
 - Site: [envoku.github.io](https://envoku.github.io)
