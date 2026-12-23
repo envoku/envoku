@@ -10,23 +10,26 @@ I write Rust for fun and to learn. I like reading source code, fixing small thin
 - Developer tooling, internals, and AI-assisted workflows
 - Git, Linux, Markdown, and small open-source fixes (•̀ᴗ•́)و
 
-### Featured Project
+### Projects
 
 **[qel](https://github.com/envoku/qel)** — a self-contained, pure-Rust Git implementation.
 
-- Object store, index, packfiles/deltas, wire protocols v0 & v2, and native SSH/HTTPS transports — all Git semantics written in-tree
-- Bidirectional interop with real `git` (`git fsck --strict`, `upload-pack` / `receive-pack`, reflogs, stashes, tags, `format-patch` / `git am`)
-- Only byte- and wire-level crates (`flate2`, `sha1`, `crc32fast`, `ureq`/`rustls`, `russh`/`tokio`) — no `curl`, `ssh`, or OpenSSL needed
-- Ships with an installable agent skill (`qel install-skill`)
+- Object store, packfiles/deltas, wire protocols v0 & v2, native SSH/HTTPS — Git semantics in-tree
+- Bidirectional interop with real `git`; ships an installable agent skill (`qel install-skill`)
+- Docs: [envoku.github.io/qel](https://envoku.github.io/qel/)
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/envoku/qel/main/install.sh | sh
 ```
 
+**[mirel](https://github.com/envoku/mirel)** — a web browser written from scratch in Rust.
+
+- Own HTML, CSS, layout, rendering, networking, and JS engines
+- Not Chromium, not Gecko (｡•̀ᴗ-)✧
+
 ### Elsewhere
 
-Still figuring out what to build next, and enjoying the detour (・ω・)
-
+- Site: [envoku.github.io](https://envoku.github.io)
 - GitHub: [@envoku](https://github.com/envoku)
 - Email: [envoku@icloud.com](mailto:envoku@icloud.com)
 
